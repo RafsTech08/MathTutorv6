@@ -1,0 +1,24 @@
+/****************************************************************************
+Program......! MathTutorV5
+Programmer(s)! Rafael Schmauch
+Section......! 3 (12:00 pm)
+Date.........! 11/30/2026
+Github Repo..! https://github.com/MalachiByrd/MathTutorV4
+Description: all prototypes for the math tutor functions
+*********************************************************************/
+
+#ifndef MATHTUTORV5_MATH_TUTOR_H
+#define MATHTUTORV5_MATH_TUTOR_H
+
+using namespace std;
+
+void DisplayGameIntro();
+string GetuserName();
+vector<int> GenerateRandomQuestion(int mathLevel);
+int GetNumericValue();
+bool GiveThreeAttempts(string userName, vector<int> &currentQuestion);
+void CheckForLevelChange(int &totalCorrect, int &totalIncorrect, int &mathLevel);
+string AskToPlayAgain(string userName);
+void DisplaySummaryReport(const vector<vector<int> > &allQuestions);
+
+#endif //MATHTUTORV5_MATH_TUTOR_H
