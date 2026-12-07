@@ -20,5 +20,6 @@ bool GiveThreeAttempts(string userName, vector<int> &currentQuestion);
 void CheckForLevelChange(int &totalCorrect, int &totalIncorrect, int &mathLevel);
 string YesNoQuestion(string question);
 void DisplaySummaryReport(const vector<vector<int> > &allQuestions);
+void SaveCurrentGame(string userName, const vector<vector<int>>& allQuestions);
 
 #endif //MATHTUTORV5_MATH_TUTOR_H
