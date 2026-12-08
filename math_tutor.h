@@ -13,6 +13,7 @@ Description: all prototypes for the math tutor functions
 using namespace std;
 
 void DisplayGameIntro();
+int LoadPreviousGame(string userName, vector<vector<int>>& allQuestions);
 string GetuserName();
 vector<int> GenerateRandomQuestion(int mathLevel);
 int GetNumericValue();
