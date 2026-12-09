@@ -370,8 +370,7 @@ void SaveCurrentGame(string userName, const vector<vector<int>>& allQuestions) {
         << allQuestions.at(i).at(2) << " "
         << allQuestions.at(i).at(3) << " "
         << allQuestions.at(i).at(4) << " "
-        << allQuestions.at(i).at(5) << " " << endl;
-        return;
+        << allQuestions.at(i).at(5) << endl;
     } outFS.close();
 } //end SaveCurrentGame
 
@@ -380,14 +379,12 @@ int LoadPreviousGame(string userName, vector<vector<int>>& allQuestions){
     ifstream inFS;
     int mathLevel = 1;
     int leftNumber = 0;
-    char mathSymbol = '?';
+    int mathSymbol = '?';
     int rightNumber = 0;
     int attempts = 0;
+    int correctAnswer = 0;
 
-
-    cout << "Loading game data, please wait..." << endl;
     inFS.open(FILE_NAME);
-
     if (!inFS.is_open()) {
         cout << "looks like you've never played the game before, good luck" << endl;
         return mathLevel;
@@ -400,12 +397,12 @@ int LoadPreviousGame(string userName, vector<vector<int>>& allQuestions){
         return mathLevel;
     }
     cout << "Loading game data, please wait..." << endl;
-    while (!inFS >> mathLevel >> leftNumber >> mathSymbol >> rightNumber >> attempts) {
-        allQuestions.push_back({mathLevel, leftNumber, mathSymbol, rightNumber, attempts});
+    while (inFS >> mathLevel >> leftNumber >> mathSymbol >> rightNumber >> correctAnswer >> attempts) {
+        allQuestions.push_back({mathLevel, leftNumber, mathSymbol, rightNumber, correctAnswer, attempts});
     }
     if (!inFS.eof()) {
         inFS.close();
-        throw runtime_error("Could not open " + FILE_NAME + " file.");
+        throw runtime_error("Could not read entire file " + FILE_NAME + " file.");
     }
     inFS.close();
     return mathLevel;
