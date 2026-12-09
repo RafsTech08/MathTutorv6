@@ -34,6 +34,7 @@ int main() {
     int mathLevel = 1;
 
 
+
     string userName = "";
     string ynResponse = "";
 
@@ -47,12 +48,13 @@ int main() {
 
     userName = GetuserName();
 
-        try {
+    try {
         mathLevel = LoadPreviousGame(userName, allQuestions);
     } catch (runtime_error& e) {
         cout << endl;
         cout << e.what() << endl;
     }
+
 
 
 
@@ -91,6 +93,8 @@ int main() {
         cout << endl;
         cout << e.what() << endl;
     }
+
+
 
 
 
