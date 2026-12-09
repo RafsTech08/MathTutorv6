@@ -7,6 +7,5 @@ include_directories(.)
 
 add_executable(MathTutorv6
         main.cpp
-        main.h
         math_tutor.h
-        cmake-build-debug/math_tutor.cpp)
+        math_tutor.cpp)
