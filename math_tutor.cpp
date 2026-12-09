@@ -161,10 +161,9 @@ vector<int> GenerateRandomQuestion(int mathLevel) {
         default:
             // Error handling
             cout << "Invalid question type: " << mathType << endl;
-            cout << "Program ended with an error -1" << endl;
             cout << "Please report this error to the system administrator." << endl;
-            exit(-1); // end of program due to an error
-    } //End of Switch
+            throw runtime_error("Invalid Math Type: " + mathType); //end of program due to error
+        }
 
    return {mathLevel, leftNumber, mathSymbol, rightNumber, correctAnswer,};
 } // end of GenerateRandomQuestion
