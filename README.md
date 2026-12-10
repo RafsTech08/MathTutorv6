@@ -8,13 +8,9 @@
 [@RafsTech08](https://github.com/RafsTech08) Rafael Schmauch
 
 # New Features 
-- Divide main into several smaller functions
-- store prototypes in a header file
-- store all functions in a matching source file (other than main)
+- Saving and loading
 # New Concepts Used
-- Functions (return type, parameters, arguments)
-- header file and prototypes
-- source file
+- Saving and loading from a txt file.
 
 # Summary
 This is a Silly Simple Math Tutor for young children/teens.
@@ -43,4 +39,5 @@ This is a Silly Simple Math Tutor for young children/teens.
 - CheckForLevelChange(totalCorrect, totalIncorrect, mathLevel): Moves user up a level if 3 correct answers, and down if 3 incorrect, then resets the counters
 - AskToPlayAgain(userName): Asks if user wants to continue, only accepts y/n, yes or no, returns answer in lower case
 - DisplaySummaryReport(allQuestions): Prints a table of every question and user performance, followed by percent correct.
-- 
+- SaveCurrentGame: saves the current game
+- LoadPreviousGame: loads previous game
