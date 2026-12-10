@@ -30,6 +30,7 @@ This is a Silly Simple Math Tutor for young children/teens.
   -After answering 3 incorrect answers in a row, level down by the range of 10
   -Uses a while loop to validate numeric input
   -Now updated to use header files and source files
+  - Saves and loads game data from a txt file
 
 # Functions 
 - DisplayGameIntro: Prints welcome banner and some silly (very not dad jokey) math jokes
